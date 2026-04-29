@@ -15,7 +15,7 @@ A simple Flutter app that changes the background color on tap and shows color in
 - `lib/widgets` - reusable UI components
 
 ## Live demo
-[App link]
+[App link] https://mchprzygoda.github.io/Hello-there/
 
 ## Getting started
 ```bash
