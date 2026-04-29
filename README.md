@@ -1,17 +1,24 @@
-# hello_app
+# Hello Color App
 
-A new Flutter project.
+A simple Flutter app that changes the background color on tap and shows color information.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- tap the screen to generate a random color
+- display tap count
+- display formatted color value (HEX)
 
-A few resources to get you started if this is your first Flutter project:
+## Project structure
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- `lib/logic` - color generation and formatting logic
+- `lib/presentation` - screen-level UI
+- `lib/widgets` - reusable UI components
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Live demo
+[App link]
+
+## Getting started
+```bash
+flutter pub get
+flutter run
+
